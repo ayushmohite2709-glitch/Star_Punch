@@ -1,0 +1,17 @@
+{
+  "name": "Star Punch! — 3D Pixel Space Shooter",
+  "short_name": "Star Punch!",
+  "description": "A retro 90s comic-style 3D pixel space shooter. Blast saucers, dodge bullets, punch the mothership!",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b0626",
+  "theme_color": "#0b0626",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
